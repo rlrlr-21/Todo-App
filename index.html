@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body class="w-full h-screen bg-gradient-to-br from-blue-400 to-purple-300">
+    <main class="h-screen w-[40%] mx-auto flex items-center justify-center">
+
+        <div class="w-[80%] h-[90%] bg-white rounded-lg">
+            <h3 class="text-center font-bold my-3">Todo App </h3>
+            
+            <div class="flex w-full px-5 gap-2">
+                <input id="taskInput" class="rounded-md border-2 w-[95%]" type="text">
+                <button onclick="add()" class="bg-blue-500 rounded-md px-2 text-white font-semibold"><i class="ri-add-line"></i></button>
+            </div>
+
+            <div id="taskContainer" class="bg-pink-200 mx-auto w-[90%] h-[75%] mt-8 flex flex-col gap-2">
+
+
+            </div>
+        
+
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
